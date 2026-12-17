@@ -1,0 +1,1 @@
+First release of Waraqa for Android. Merge, split, and convert images to PDF on your device. Images to PDF now starts with fit to image and full bleed selected, and the app can show a notification when a PDF is saved. When a newer version is required, the app shows an update message.
